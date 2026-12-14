@@ -27,8 +27,7 @@ export default class ResourceScope {
   /** Provision an owned resource and make sure it doesn't outlive us. */
   public create = async <Controls extends object, Args extends Array<unknown>>(
     factory:
-      | ParametrizedResourceFactory<Controls, Args>
-      | ResourceFactory<Controls>,
+      ParametrizedResourceFactory<Controls, Args> | ResourceFactory<Controls>,
     ...args: Args
   ): Promise<Controls & AsyncDisposable> => {
     if (this.#curfew.enforced) {

@@ -10,8 +10,7 @@ export const createRoot = async <
 >(
   /** An async function that resolves to a resource. */
   factory:
-    | ParametrizedResourceFactory<Controls, Args>
-    | ResourceFactory<Controls>,
+    ParametrizedResourceFactory<Controls, Args> | ResourceFactory<Controls>,
   ...args: Args
 ): Promise<Controls & AsyncDisposable> => {
   const rootContext = Object.create(null);
