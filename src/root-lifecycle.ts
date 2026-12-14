@@ -3,12 +3,15 @@ import { ParametrizedResourceFactory } from './utility-types';
 import { ResourceFactory } from './utility-types';
 import { resources, roots } from './global-weakrefs';
 
-/** Provision a resource and return its external API. */
+/**
+ * Provision a resource and return its external API.
+ *
+ * @param factory - An async function that resolves to a resource.
+ */
 export const createRoot = async <
   Controls extends object,
   Args extends Array<unknown>,
 >(
-  /** An async function that resolves to a resource. */
   factory:
     ParametrizedResourceFactory<Controls, Args> | ResourceFactory<Controls>,
   ...args: Args
