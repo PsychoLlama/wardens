@@ -28,7 +28,7 @@
 export default function wrapWithProxy<T extends object>(
   value: T,
   destroy: (handle: object) => Promise<void>,
-) {
+): { proxy: T & AsyncDisposable; revoke: () => void } {
   const { proxy, revoke } = Proxy.revocable(value, {
     get(target, property, receiver) {
       if (property === Symbol.asyncDispose) {

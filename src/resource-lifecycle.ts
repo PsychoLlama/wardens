@@ -63,7 +63,7 @@ export const createWithContext = async <
  * Tear down the resource and all its children, permanently destroying the
  * reference. This works on both root resources and child resources.
  */
-export const destroy = async (handle: object) => {
+export const destroy = async (handle: object): Promise<void> => {
   if (!constructed.has(handle)) {
     throw new Error('Cannot destroy object. It is not a resource.');
   }

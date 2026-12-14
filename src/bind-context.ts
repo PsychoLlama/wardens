@@ -14,7 +14,7 @@
  *   exports = () => bindContext(new Set())
  *
  */
-export default function bindContext<T extends object>(value: T) {
+export default function bindContext<T extends object>(value: T): T {
   const methodBindings = new WeakMap<object, AnyMethod>();
 
   return new Proxy(value, {

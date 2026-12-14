@@ -45,7 +45,7 @@ export default class ResourceScope {
    * Tear down a resource. Happens automatically when resource owners are
    * deallocated.
    */
-  public destroy = async (resource: object) => {
+  public destroy = async (resource: object): Promise<void> => {
     if (this.#destroyed.has(resource)) {
       throw new Error('Resource already destroyed.');
     }
