@@ -11,8 +11,7 @@ export const createWithContext = async <
 >(
   state: InheritedContext,
   factory:
-    | ParametrizedResourceFactory<Controls, Args>
-    | ResourceFactory<Controls>,
+    ParametrizedResourceFactory<Controls, Args> | ResourceFactory<Controls>,
   ...args: Args
 ): Promise<Controls & AsyncDisposable> => {
   const curfew = { enforced: false };
