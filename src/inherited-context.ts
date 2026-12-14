@@ -25,8 +25,10 @@ export class ContextHandle<Value> {
 /**
  * Create a context object that is used to get and set context values in the
  * resource hierarchy.
+ *
+ * @param getDefaultContext - Returns a default value if the context could not
+ * be found.
  */
 export const createContext = <Value>(
-  /** Returns a default value if the context could not be found. */
   getDefaultContext: () => Value,
 ): ContextHandle<Value> => new ContextHandle(getDefaultContext);

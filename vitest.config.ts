@@ -1,6 +1,6 @@
-import { defineConfig } from 'vitest/config';
+import type { ViteUserConfig } from 'vitest/config';
 
-export default defineConfig({
+const config: ViteUserConfig = {
   test: {
     globals: true,
     exclude: ['.direnv', 'node_modules', 'dist', '.git', '.cache'],
@@ -8,4 +8,6 @@ export default defineConfig({
       include: ['src'],
     },
   },
-});
+};
+
+export default config;

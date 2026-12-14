@@ -1,7 +1,7 @@
-import { defineConfig } from 'vite';
+import type { UserConfig } from 'vite';
 import { dts } from 'rolldown-plugin-dts';
 
-export default defineConfig({
+const config: UserConfig = {
   plugins: [dts()],
   // Vite strips TypeScript from every `.ts` module, including the `.d.ts`
   // files rolldown-plugin-dts bundles, which leaves them empty.
@@ -15,4 +15,6 @@ export default defineConfig({
       external: [/^node:/],
     },
   },
-});
+};
+
+export default config;
