@@ -17,6 +17,15 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 - Renamed public type `ResourceContext` to `ResourceScope`.
 - `destroy(...)` is no longer allowed to destroy child resources, only roots.
 - Added tree-shaking metadata. This is useful for bundle analysis tools.
+- The build now targets newer runtimes. It ships native private fields and class fields instead of transpiling them.
+
+### Removed
+
+- Dropped the CommonJS build. `require('wardens')` still works on runtimes that can `require(...)` ES modules (Node 20.19+ and 22.12+).
+
+### Fixed
+
+- Types now resolve under the `bundler`, `node16`, and `nodenext` module resolution settings.
 
 ## [0.5.1] - 2023-08-12
 
