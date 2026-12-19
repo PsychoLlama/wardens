@@ -34,7 +34,7 @@ importers:
         version: 3.10.3
       rolldown-plugin-dts:
         specifier: ^0.31.0
-        version: 0.31.0(@typescript/typescript6@6.0.2)(rolldown@1.5.0)
+        version: 0.31.2(@typescript/typescript6@6.0.2)(rolldown@1.5.0)
       typescript:
         specifier: npm:@typescript/typescript6@^6.0.0
         version: '@typescript/typescript6@6.0.2'
@@ -858,8 +858,8 @@ packages:
   resolve-pkg-maps@1.0.0:
     resolution: {integrity: sha512-seS2Tj26TBVOC2NIc2rOe2y2ZO7efxITtLZcGSOnHHNOQ7CkiUBfw0Iw2ck6xkIhPwLhKNLS8BO+hEpngQlqzw==}
 
-  rolldown-plugin-dts@0.31.0:
-    resolution: {integrity: sha512-SPVqnLmdRYVGBoKzMR2wr6sKGW5b5Ykt7tzWCzfypucTu2p8iAK0n3xZnIwdU89tF0qyX0UIUBmqz4cVAjHVOw==}
+  rolldown-plugin-dts@0.31.2:
+    resolution: {integrity: sha512-hkHUdnHC+nRv8TpREYB4UPWIKfRQYv0R5QD8owJwFes+NFqLY86AZTv1uBqg64xZdoYKcEW5HJ7hCfVIjFNTjQ==}
     engines: {node: ^22.18.0 || ^24.11.0 || >=26.0.0}
     peerDependencies:
       '@volar/typescript': ~2.4.0
@@ -1738,7 +1738,7 @@ snapshots:
 
   resolve-pkg-maps@1.0.0: {}
 
-  rolldown-plugin-dts@0.31.0(@typescript/typescript6@6.0.2)(rolldown@1.5.0):
+  rolldown-plugin-dts@0.31.2(@typescript/typescript6@6.0.2)(rolldown@1.5.0):
     dependencies:
       get-tsconfig: 5.0.0-beta.7
       obug: 3.0.0
